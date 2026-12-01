@@ -1,16 +1,13 @@
 {
  "alertados": {},
- "cupons_vistos": {
-  "cupom:1456": "2027-01-01 00:00",
-  "cupom:2445": "2026-11-30 23:59"
- },
+ "cupons_vistos": {},
  "enviados": {},
  "falhas": {
   "Descuentos Rata": 0,
   "Descuentos Rata@nuvem": 0,
   "Descuentos Rata@pc": 0,
   "Knasta": 0,
-  "Knasta@nuvem": 15,
+  "Knasta@nuvem": 16,
   "Knasta@pc": 0,
   "SoloTodo": 0,
   "SoloTodo@nuvem": 0,
