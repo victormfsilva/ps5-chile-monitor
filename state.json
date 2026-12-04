@@ -1,15 +1,13 @@
 {
  "alertados": {},
- "cupons_vistos": {
-  "cupom:1456": "2027-01-01 00:00"
- },
+ "cupons_vistos": {},
  "enviados": {},
  "falhas": {
   "Descuentos Rata": 0,
   "Descuentos Rata@nuvem": 0,
   "Descuentos Rata@pc": 0,
   "Knasta": 0,
-  "Knasta@nuvem": 13,
+  "Knasta@nuvem": 0,
   "Knasta@pc": 0,
   "SoloTodo": 0,
   "SoloTodo@nuvem": 0,
@@ -23,6 +21,6 @@
   "disco+controle": 797019
  },
  "ultimo_resumo": "2026-12-03",
- "ultimo_sinal": "2026-12-04T06:49-03:00",
+ "ultimo_sinal": "2026-12-04T07:55-03:00",
  "verif": {}
 }
