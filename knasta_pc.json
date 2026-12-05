@@ -1,30 +1,9 @@
 {
 "ofertas": [
 {
-"cartao": 699990,
-"controle": false,
-"dia": "04-12-2026",
-"familia": "digital",
-"fonte": "knasta",
-"id": "knasta:falabella#80648266",
-"ids": [
-"20digital",
-"20sony",
-"80648266"
-],
-"loja": "Falabella",
-"loja_key": "falabella",
-"minimo_hist": 599990,
-"minimo_hist_dia": "06-10-2026",
-"normal": 719990,
-"preco": 699990,
-"produto": "Consola PS5 HW Digital GT7 A",
-"url": "https://www.falabella.com/falabella-cl/product/80648266/Consola%20PS5%20HW%20Digital%20GT7%20A%20Sony"
-},
-{
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "disco",
 "fonte": "knasta",
 "id": "knasta:lider#00071171957089",
@@ -43,7 +22,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:paris#316547999",
@@ -62,7 +41,28 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
+"familia": "digital",
+"fonte": "knasta",
+"id": "knasta:falabella#80648266",
+"ids": [
+"20digital",
+"20sony",
+"80648266"
+],
+"loja": "Falabella",
+"loja_key": "falabella",
+"minimo_hist": 599990,
+"minimo_hist_dia": "06-10-2026",
+"normal": 719990,
+"preco": 719990,
+"produto": "Consola PS5 HW Digital GT7 A",
+"url": "https://www.falabella.com/falabella-cl/product/80648266/Consola%20PS5%20HW%20Digital%20GT7%20A%20Sony"
+},
+{
+"cartao": null,
+"controle": false,
+"dia": "05-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:lider#00071171902355",
@@ -81,7 +81,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:pcfactory#54253",
@@ -100,26 +100,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
-"familia": "disco",
-"fonte": "knasta",
-"id": "knasta:paris#316545999",
-"ids": [
-"316545999"
-],
-"loja": "Paris",
-"loja_key": "paris",
-"minimo_hist": 699990,
-"minimo_hist_dia": "06-10-2026",
-"normal": 799990,
-"preco": 799990,
-"produto": "Consola PS5 Standard con Astro Bot y Gran Turismo 7",
-"url": "https://www.paris.cl/consola-ps5-standard-con-astro-bot-y-gran-turismo-7-316545999.html"
-},
-{
-"cartao": null,
-"controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:lider#00071171957094",
@@ -138,7 +119,26 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
+"familia": "disco",
+"fonte": "knasta",
+"id": "knasta:paris#316545999",
+"ids": [
+"316545999"
+],
+"loja": "Paris",
+"loja_key": "paris",
+"minimo_hist": 699990,
+"minimo_hist_dia": "06-10-2026",
+"normal": 799990,
+"preco": 799990,
+"produto": "Consola PS5 Standard con Astro Bot y Gran Turismo 7",
+"url": "https://www.paris.cl/consola-ps5-standard-con-astro-bot-y-gran-turismo-7-316545999.html"
+},
+{
+"cartao": null,
+"controle": false,
+"dia": "05-12-2026",
 "familia": "disco",
 "fonte": "knasta",
 "id": "knasta:lider#00071171902395",
@@ -157,7 +157,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "disco",
 "fonte": "knasta",
 "id": "knasta:lider#00071171954852",
@@ -176,7 +176,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "disco",
 "fonte": "knasta",
 "id": "knasta:falabella#80648267",
@@ -197,7 +197,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "disco",
 "fonte": "knasta",
 "id": "knasta:lider#00071171902318",
@@ -216,7 +216,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:easy#MKH4ZJHH3D",
@@ -235,7 +235,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:lider_supermercado#00071171902355",
@@ -254,7 +254,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "disco",
 "fonte": "knasta",
 "id": "knasta:pcfactory#58644",
@@ -273,7 +273,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:mercadolibre#MLC2042976779",
@@ -284,53 +284,15 @@
 "loja_key": "mercadolibre",
 "minimo_hist": 617061,
 "minimo_hist_dia": "13-11-2026",
-"normal": 847776,
-"preco": 847776,
+"normal": 855769,
+"preco": 855769,
 "produto": "Playstation 5: Consola Slim Digital De 825gb + 2 Videojuegos Blanco",
 "url": "https://www.mercadolibre.cl/bundle-playstation-digital-con-astrobot-gran-turismo-7-blanco/p/MLC2042976779"
 },
 {
 "cartao": null,
 "controle": false,
-"dia": "04-12-2026",
-"familia": "digital",
-"fonte": "knasta",
-"id": "knasta:mercadolibre#MLCU6054758865",
-"ids": [
-"mlcu6054758865"
-],
-"loja": "Mercado Libre",
-"loja_key": "mercadolibre",
-"minimo_hist": null,
-"minimo_hist_dia": null,
-"normal": 789990,
-"preco": 789990,
-"produto": "Kit Ps5: Gta Vi Standard Code In Box + Ps5 Slim Digital 825gb Astro Bot Y Gt7",
-"url": "https://www.mercadolibre.cl/kit-ps5-gta-vi-standard-code-in-box-ps5-slim-digital-825gb-astro-bot-y-gt7/up/MLCU6054758865"
-},
-{
-"cartao": null,
-"controle": false,
-"dia": "04-12-2026",
-"familia": "disco",
-"fonte": "knasta",
-"id": "knasta:mercadolibre#MLCU6113884508",
-"ids": [
-"mlcu6113884508"
-],
-"loja": "Mercado Libre",
-"loja_key": "mercadolibre",
-"minimo_hist": null,
-"minimo_hist_dia": null,
-"normal": 859990,
-"preco": 859990,
-"produto": "Kit Ps5: Ps5 Slim Standard 1tb Astro Bot Gt7 + Gta Vi Standard Code In Box",
-"url": "https://www.mercadolibre.cl/kit-ps5-ps5-slim-standard-1tb-astro-bot-gt7-gta-vi-standard-code-in-box/up/MLCU6113884508"
-},
-{
-"cartao": null,
-"controle": false,
-"dia": "04-12-2026",
+"dia": "05-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:mercadolibre#MLC61403702",
@@ -347,5 +309,5 @@
 "url": "https://www.mercadolibre.cl/consola-playstation-5-digital-slim-juego-astro-bot-y-gran-turismo-7/p/MLC61403702"
 }
 ],
-"quando": "2026-12-04T23:50-03:00"
+"quando": "2026-12-05T11:06-03:00"
 }
