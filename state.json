@@ -2,6 +2,7 @@
  "alertados": {},
  "cupons_vistos": {},
  "enviados": {
+  "mercadolibre|digital|618115": "2026-12-17T01:30-03:00",
   "paris|digital+controle|699990": "2026-12-16T18:04-03:00"
  },
  "falhas": {
@@ -9,7 +10,7 @@
   "Descuentos Rata@nuvem": 0,
   "Descuentos Rata@pc": 0,
   "Knasta": 0,
-  "Knasta@nuvem": 1,
+  "Knasta@nuvem": 0,
   "Knasta@pc": 0,
   "SoloTodo": 0,
   "SoloTodo@nuvem": 0,
@@ -17,12 +18,12 @@
  },
  "heartbeat_local": "2026-12-16T19:35-03:00",
  "menor_por_familia": {
-  "digital": 619990,
+  "digital": 618115,
   "digital+controle": 699990,
   "disco": 599990,
   "disco+controle": 797019
  },
  "ultimo_resumo": "2026-12-16",
- "ultimo_sinal": "2026-12-17T01:05-03:00",
+ "ultimo_sinal": "2026-12-17T01:30-03:00",
  "verif": {}
 }
