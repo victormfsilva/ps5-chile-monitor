@@ -1,8 +1,6 @@
 {
  "alertados": {},
- "cupons_vistos": {
-  "cupom:1456": "2027-01-01 00:00"
- },
+ "cupons_vistos": {},
  "enviados": {
   "mercadolibre|digital|618115": "2026-12-17T01:30-03:00",
   "paris|digital+controle|699990": "2026-12-16T18:04-03:00"
@@ -12,7 +10,7 @@
   "Descuentos Rata@nuvem": 0,
   "Descuentos Rata@pc": 0,
   "Knasta": 0,
-  "Knasta@nuvem": 3,
+  "Knasta@nuvem": 0,
   "Knasta@pc": 0,
   "SoloTodo": 0,
   "SoloTodo@nuvem": 0,
