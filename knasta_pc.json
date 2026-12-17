@@ -3,26 +3,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "13-12-2026",
-"familia": "disco",
-"fonte": "knasta",
-"id": "knasta:lider#00071171957089",
-"ids": [
-"00071171957089"
-],
-"loja": "Lider Electrohogar",
-"loja_key": "lider",
-"minimo_hist": 739990,
-"minimo_hist_dia": "01-12-2026",
-"normal": 699990,
-"preco": 699990,
-"produto": "Consola PS5 Slim Standard 1TB + 2 Juegos PS5 Sony",
-"url": "https://www.lider.cl/ip/Consola-PS5-Slim-Standard-1TB-2-Juegos-PS5-Sony/00071171957089?athbdg=L1300"
-},
-{
-"cartao": null,
-"controle": false,
-"dia": "13-12-2026",
+"dia": "17-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:pcfactory#54253",
@@ -41,7 +22,45 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "13-12-2026",
+"dia": "17-12-2026",
+"familia": "disco",
+"fonte": "knasta",
+"id": "knasta:lider#00071171902395",
+"ids": [
+"00071171902395"
+],
+"loja": "Lider Electrohogar",
+"loja_key": "lider",
+"minimo_hist": 729990,
+"minimo_hist_dia": "12-10-2026",
+"normal": 779990,
+"preco": 779990,
+"produto": "Consola PlayStation 5 Estándar Disco con Astro Bot y Gran Turismo 7",
+"url": "https://www.lider.cl/ip/Consola-PlayStation-5-Est-ndar-Disco-con-Astro-Bot-y-Gran-Turismo-7/00071171902395?athbdg=L1300"
+},
+{
+"cartao": null,
+"controle": false,
+"dia": "17-12-2026",
+"familia": "digital",
+"fonte": "knasta",
+"id": "knasta:lider#00071171902355",
+"ids": [
+"00071171902355"
+],
+"loja": "Lider Electrohogar",
+"loja_key": "lider",
+"minimo_hist": 589990,
+"minimo_hist_dia": "07-10-2026",
+"normal": 699990,
+"preco": 699990,
+"produto": "Consola PlayStation 5 Edición Digital con Astro Bot y Gran Turismo 7",
+"url": "https://www.lider.cl/ip/Consola-PlayStation-5-Edici-n-Digital-con-Astro-Bot-y-Gran-Turismo-7/00071171902355?athbdg=L1300"
+},
+{
+"cartao": null,
+"controle": false,
+"dia": "17-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:lider#00071171957084",
@@ -60,26 +79,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "13-12-2026",
-"familia": "disco",
-"fonte": "knasta",
-"id": "knasta:lider#00071171902395",
-"ids": [
-"00071171902395"
-],
-"loja": "Lider Electrohogar",
-"loja_key": "lider",
-"minimo_hist": 729990,
-"minimo_hist_dia": "12-10-2026",
-"normal": 769990,
-"preco": 769990,
-"produto": "Consola PlayStation 5 Estándar Disco con Astro Bot y Gran Turismo 7",
-"url": "https://www.lider.cl/ip/Consola-PlayStation-5-Est-ndar-Disco-con-Astro-Bot-y-Gran-Turismo-7/00071171902395?athbdg=L1300"
-},
-{
-"cartao": null,
-"controle": false,
-"dia": "13-12-2026",
+"dia": "17-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:falabella#80648266",
@@ -100,26 +100,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "13-12-2026",
-"familia": "digital",
-"fonte": "knasta",
-"id": "knasta:lider#00071171902355",
-"ids": [
-"00071171902355"
-],
-"loja": "Lider Electrohogar",
-"loja_key": "lider",
-"minimo_hist": 589990,
-"minimo_hist_dia": "07-10-2026",
-"normal": 699990,
-"preco": 699990,
-"produto": "Consola PlayStation 5 Edición Digital con Astro Bot y Gran Turismo 7",
-"url": "https://www.lider.cl/ip/Consola-PlayStation-5-Edici-n-Digital-con-Astro-Bot-y-Gran-Turismo-7/00071171902355?athbdg=L1300"
-},
-{
-"cartao": null,
-"controle": false,
-"dia": "13-12-2026",
+"dia": "17-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:paris#316547999",
@@ -138,7 +119,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "13-12-2026",
+"dia": "17-12-2026",
 "familia": "disco",
 "fonte": "knasta",
 "id": "knasta:paris#316545999",
@@ -157,26 +138,26 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "13-12-2026",
-"familia": "disco",
+"dia": "17-12-2026",
+"familia": "digital",
 "fonte": "knasta",
-"id": "knasta:lider#00071171954852",
+"id": "knasta:easy#MKH4ZJHH3D",
 "ids": [
-"00071171954852"
+"mkh4zjhh3d"
 ],
-"loja": "Lider Electrohogar",
-"loja_key": "lider",
-"minimo_hist": 1098990,
-"minimo_hist_dia": "03-11-2026",
-"normal": 1199990,
-"preco": 1199990,
-"produto": "CONSOLA SONY PS5 CON DISCO",
-"url": "https://www.lider.cl/ip/CONSOLA-SONY-PS5-CON-DISCO/00071171954852"
+"loja": "Easy",
+"loja_key": "easy",
+"minimo_hist": 969990,
+"minimo_hist_dia": "02-12-2026",
+"normal": 999990,
+"preco": 999990,
+"produto": "Consola Playstation PS5 Slim Digital + 2 Juegos",
+"url": "https://www.easy.cl/consola-playstation-ps5-slim-digital-2-juegos-mkh4zjhh3d/p"
 },
 {
 "cartao": null,
 "controle": false,
-"dia": "13-12-2026",
+"dia": "17-12-2026",
 "familia": "disco",
 "fonte": "knasta",
 "id": "knasta:lider#00071171902318",
@@ -193,9 +174,28 @@
 "url": "https://www.lider.cl/ip/Consola-Ps5-Slim-Disc-Edition-Ghost-Of-Yotei-4k-30fps-1tb/00071171902318"
 },
 {
+"cartao": 699990,
+"controle": true,
+"dia": "17-12-2026",
+"familia": "digital",
+"fonte": "knasta",
+"id": "knasta:paris#MKNO07O202",
+"ids": [
+"mkno07o202"
+],
+"loja": "Paris",
+"loja_key": "paris",
+"minimo_hist": 709990,
+"minimo_hist_dia": "06-10-2026",
+"normal": 779990,
+"preco": 699990,
+"produto": "Consola Sony Playstation 5 Slim Edición Digital + Control Dualsense Adicional",
+"url": "https://www.paris.cl/consola-sony-playstation-5-slim-edicion-digital-control-dualsense-adicional-MKNO07O202.html"
+},
+{
 "cartao": null,
 "controle": false,
-"dia": "13-12-2026",
+"dia": "17-12-2026",
 "familia": "disco",
 "fonte": "knasta",
 "id": "knasta:falabella#80648267",
@@ -216,7 +216,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "13-12-2026",
+"dia": "17-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:lider#00071171957094",
@@ -235,7 +235,7 @@
 {
 "cartao": null,
 "controle": false,
-"dia": "13-12-2026",
+"dia": "17-12-2026",
 "familia": "disco",
 "fonte": "knasta",
 "id": "knasta:pcfactory#58644",
@@ -253,8 +253,141 @@
 },
 {
 "cartao": null,
+"controle": true,
+"dia": "17-12-2026",
+"familia": "digital",
+"fonte": "knasta",
+"id": "knasta:lider#00039652228496",
+"ids": [
+"00039652228496"
+],
+"loja": "Lider Electrohogar",
+"loja_key": "lider",
+"minimo_hist": 739990,
+"minimo_hist_dia": "13-10-2026",
+"normal": 779990,
+"preco": 779990,
+"produto": "Consola Sony Playstation 5 Slim Edición Digital + Control Dualsense Adicional Blanco",
+"url": "https://www.lider.cl/ip/Consola-Sony-Playstation-5-Slim-Edici-n-Digital-Control-Dualsense-Adicional-Blanco/00039652228496?athbdg=L1300"
+},
+{
+"cartao": null,
+"controle": true,
+"dia": "17-12-2026",
+"familia": "digital",
+"fonte": "knasta",
+"id": "knasta:lider#00042979008943",
+"ids": [
+"00042979008943"
+],
+"loja": "Lider Electrohogar",
+"loja_key": "lider",
+"minimo_hist": 739990,
+"minimo_hist_dia": "13-10-2026",
+"normal": 779990,
+"preco": 779990,
+"produto": "Consola Sony Playstation 5 Slim Edición Digital + Control Dualsense Adicional Midnight Black",
+"url": "https://www.lider.cl/ip/Consola-Sony-Playstation-5-Slim-Edici-n-Digital-Control-Dualsense-Adicional-Midnight-Black/00042979008943?athbdg=L1300"
+},
+{
+"cartao": null,
+"controle": true,
+"dia": "17-12-2026",
+"familia": "digital",
+"fonte": "knasta",
+"id": "knasta:easy#MKNO07O202",
+"ids": [
+"mkno07o202"
+],
+"loja": "Easy",
+"loja_key": "easy",
+"minimo_hist": 759990,
+"minimo_hist_dia": "28-11-2026",
+"normal": 899990,
+"preco": 899990,
+"produto": "Consola Sony Playstation 5 Slim Edición Digital + Control Dualsense Adicional",
+"url": "https://www.easy.cl/consola-sony-playstation-5-slim-edicion-digital-control-dualsense-adicional-mkno07o202/p"
+},
+{
+"cartao": 769990,
+"controle": true,
+"dia": "17-12-2026",
+"familia": "digital",
+"fonte": "knasta",
+"id": "knasta:falabella#148991678",
+"ids": [
+"148991678"
+],
+"loja": "Falabella",
+"loja_key": "falabella",
+"minimo_hist": 699990,
+"minimo_hist_dia": "10-10-2026",
+"normal": 779990,
+"preco": 769990,
+"produto": "Consola Playstation 5 Slim Edición Digital + Control Dualsense Adicional Blanco.",
+"url": "https://www.falabella.com/falabella-cl/product/148991678/Consola-Sony-Playstation-5-Slim-Edicion-Digital-+-Control-Dualsense-Adicional-Blanco"
+},
+{
+"cartao": 769990,
+"controle": true,
+"dia": "17-12-2026",
+"familia": "digital",
+"fonte": "knasta",
+"id": "knasta:falabella#148993549",
+"ids": [
+"148993549"
+],
+"loja": "Falabella",
+"loja_key": "falabella",
+"minimo_hist": 699990,
+"minimo_hist_dia": "10-10-2026",
+"normal": 779990,
+"preco": 769990,
+"produto": "Consola Playstation 5 Slim Edición Digital + Control Dualsense Adicional Midnight Black.",
+"url": "https://www.falabella.com/falabella-cl/product/148993549/Consola-Sony-Playstation-5-Slim-Edicion-Digital-+-Control-Dualsense-Adicional-Midnight-Black"
+},
+{
+"cartao": null,
 "controle": false,
-"dia": "13-12-2026",
+"dia": "17-12-2026",
+"familia": "digital",
+"fonte": "knasta",
+"id": "knasta:mercadolibre#MLC2042976779",
+"ids": [
+"mlc2042976779"
+],
+"loja": "Mercado Libre",
+"loja_key": "mercadolibre",
+"minimo_hist": 611231,
+"minimo_hist_dia": "14-12-2026",
+"normal": 618115,
+"preco": 618115,
+"produto": "Consola Ps5 De 1 Tb: Astro Bot Y Gran Turismo 7 En Blanco Y Blanco Blanco",
+"url": "https://www.mercadolibre.cl/bundle-playstation-digital-con-astrobot-gran-turismo-7-blanco/p/MLC2042976779"
+},
+{
+"cartao": null,
+"controle": false,
+"dia": "17-12-2026",
+"familia": "digital",
+"fonte": "knasta",
+"id": "knasta:mercadolibre#MLCU6054758865",
+"ids": [
+"mlcu6054758865"
+],
+"loja": "Mercado Libre",
+"loja_key": "mercadolibre",
+"minimo_hist": 789971,
+"minimo_hist_dia": "14-12-2026",
+"normal": 799908,
+"preco": 799908,
+"produto": "Kit Ps5: Gta Vi Standard Code In Box + Ps5 Slim Digital 825gb Astro Bot Y Gt7",
+"url": "https://www.mercadolibre.cl/kit-ps5-gta-vi-standard-code-in-box-ps5-slim-digital-825gb-astro-bot-y-gt7/up/MLCU6054758865"
+},
+{
+"cartao": null,
+"controle": false,
+"dia": "17-12-2026",
 "familia": "digital",
 "fonte": "knasta",
 "id": "knasta:mercadolibre#MLC61403702",
@@ -265,49 +398,11 @@
 "loja_key": "mercadolibre",
 "minimo_hist": 619990,
 "minimo_hist_dia": "08-10-2026",
-"normal": 699990,
-"preco": 699990,
+"normal": 709990,
+"preco": 709990,
 "produto": "Consola Playstation 5 Digital Slim + Juego Astro Bot y Gran Turismo 7",
 "url": "https://www.mercadolibre.cl/consola-playstation-5-digital-slim-juego-astro-bot-y-gran-turismo-7/p/MLC61403702"
-},
-{
-"cartao": null,
-"controle": false,
-"dia": "13-12-2026",
-"familia": "digital",
-"fonte": "knasta",
-"id": "knasta:mercadolibre#MLCU6054758865",
-"ids": [
-"mlcu6054758865"
-],
-"loja": "Mercado Libre",
-"loja_key": "mercadolibre",
-"minimo_hist": 789990,
-"minimo_hist_dia": "04-12-2026",
-"normal": 789971,
-"preco": 789971,
-"produto": "Kit Ps5: Gta Vi Standard Code In Box + Ps5 Slim Digital 825gb Astro Bot Y Gt7",
-"url": "https://www.mercadolibre.cl/kit-ps5-gta-vi-standard-code-in-box-ps5-slim-digital-825gb-astro-bot-y-gt7/up/MLCU6054758865"
-},
-{
-"cartao": null,
-"controle": false,
-"dia": "13-12-2026",
-"familia": "digital",
-"fonte": "knasta",
-"id": "knasta:lider#00072267455006",
-"ids": [
-"00072267455006"
-],
-"loja": "Lider Electrohogar",
-"loja_key": "lider",
-"minimo_hist": 54990,
-"minimo_hist_dia": "23-10-2026",
-"normal": 50990,
-"preco": 50990,
-"produto": "CONSOLA DE VIDEOJUEGOS Bandai Namco Gundam Breaker 4 PS5",
-"url": "https://www.lider.cl/ip/CONSOLA-DE-VIDEOJUEGOS-Bandai-Namco-Gundam-Breaker-4-PS5/00072267455006"
 }
 ],
-"quando": "2026-12-13T17:45-03:00"
+"quando": "2026-12-17T13:05-03:00"
 }
