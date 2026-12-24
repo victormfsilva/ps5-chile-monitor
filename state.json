@@ -1,7 +1,5 @@
 {
- "alertados": {
-  "knasta:mercadolibre#MLC2042976779": 579045
- },
+ "alertados": {},
  "cupons_vistos": {},
  "enviados": {
   "mercadolibre|digital|579045": "2026-12-24T01:50-03:00"
@@ -11,7 +9,7 @@
   "Descuentos Rata@nuvem": 0,
   "Descuentos Rata@pc": 0,
   "Knasta": 0,
-  "Knasta@nuvem": 0,
+  "Knasta@nuvem": 1,
   "Knasta@pc": 0,
   "SoloTodo": 0,
   "SoloTodo@nuvem": 0,
